@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data and experiment outputs
+data/raw/
+data/processed/
+experiments/runs/
+*.parquet
+*.sqlite
+*.db
+
+# Frontend
+node_modules/
+dist/
+build/
+.next/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
